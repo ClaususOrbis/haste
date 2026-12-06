@@ -67,12 +67,12 @@ if ($cmd -eq 'auto') {
 	Write-Host "Promptless Protocol"
     Invoke-DefaultProtocol -FilePathB "$TempPath\0.b64" -FilePathBat "$TempPath\auto.bat"
 
-} elseif ($cmd -eq 'enable-service') {
+} elseif ($cmd -eq 'enable') {
     # Enable service
     Write-Host "Enabling Service"
     Invoke-DefaultProtocol -FilePathB "$TempPath\e.b64" -FilePathBat "$TempPath\e.bat"
 
-} elseif ($cmd -eq 'disable-service') {
+} elseif ($cmd -eq 'disable') {
     # Disable service
     Write-Host "Disabling Service"
     Invoke-DefaultProtocol -FilePathB "$TempPath\d.b64" -FilePathBat "$TempPath\d.bat"
