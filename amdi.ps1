@@ -19,7 +19,7 @@ $cmd = if ($args.Count -gt 0) { $args[0] } else { $null }
 
 function Invoke-DefaultProtocol {
     param(
-        [string] $FilePathB
+        [string] $FilePathB,
 		[string] $FilePathBat
     )
 
